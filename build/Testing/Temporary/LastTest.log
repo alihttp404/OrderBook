@@ -1,0 +1,30 @@
+Start testing: Aug 17 16:30 Azerbaijan Standard Time
+----------------------------------------------------------
+1/1 Testing: OrderBookSkeleton.EmptyBookHasNoTopOfBook
+1/1 Test: OrderBookSkeleton.EmptyBookHasNoTopOfBook
+Command: "C:/Users/alima/Documents/Praqraminq/orderbook/build/tests/orderbook_tests.exe" "--gtest_filter=OrderBookSkeleton.EmptyBookHasNoTopOfBook" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/alima/Documents/Praqraminq/orderbook/build/tests
+"OrderBookSkeleton.EmptyBookHasNoTopOfBook" start time: Aug 17 16:30 Azerbaijan Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = OrderBookSkeleton.EmptyBookHasNoTopOfBook
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OrderBookSkeleton
+[ RUN      ] OrderBookSkeleton.EmptyBookHasNoTopOfBook
+[       OK ] OrderBookSkeleton.EmptyBookHasNoTopOfBook (0 ms)
+[----------] 1 test from OrderBookSkeleton (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"OrderBookSkeleton.EmptyBookHasNoTopOfBook" end time: Aug 17 16:30 Azerbaijan Standard Time
+"OrderBookSkeleton.EmptyBookHasNoTopOfBook" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 17 16:30 Azerbaijan Standard Time

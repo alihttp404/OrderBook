@@ -1,0 +1,15 @@
+# ninja log v7
+40	1129	8086729971683007	CMakeFiles/orderbook.dir/src/order_book.cpp.obj	e4eed9eb0a455a47
+1132	1517	8086729982612017	liborderbook.a	fe1f46c1bba41c91
+53	3113	8086729971820865	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	7aa7a79066a71f04
+60	3165	8086729971884633	tests/CMakeFiles/orderbook_tests.dir/order_book_test.cpp.obj	42aa5ab9f9145c9b
+66	3922	8086729971953744	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	5a78f035abacdbd4
+47	5194	8086729971755584	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	99e668fd21880a17
+33	11964	8086729971611963	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	6d871fe7cf4905cb
+11966	12180	8086730090952440	lib/libgtest.a	5e7c328868506031
+12189	12320	8086730093177595	lib/libgtest_main.a	2ef498cf96a6f023
+12180	12333	8086730093095695	lib/libgmock.a	a2246486b9fbfed0
+12333	12457	8086730094617999	lib/libgmock_main.a	aeabc9f2cc392683
+12321	13072	8086730101893209	tests/orderbook_tests.exe	f129e2e8f5037c32
+12321	13072	8086730101893209	tests/orderbook_tests_e3b0c442_tests.cmake	f129e2e8f5037c32
+12321	13072	8086730101893209	C:/Users/alima/Documents/Praqraminq/orderbook/build/tests/orderbook_tests_e3b0c442_tests.cmake	f129e2e8f5037c32

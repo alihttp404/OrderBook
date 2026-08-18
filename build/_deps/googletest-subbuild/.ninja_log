@@ -1,0 +1,21 @@
+# ninja log v7
+2	94	8086729669126375	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	8dfaaed0ea4ea5ba
+2	94	8086729669126375	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	8dfaaed0ea4ea5ba
+95	20882	8086729876986257	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	b2fc31f99ee57c5c
+95	20882	8086729876986257	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	b2fc31f99ee57c5c
+20883	21033	8086729877093132	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	1b2c0be9cbb0a9d6
+20883	21033	8086729877093132	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	1b2c0be9cbb0a9d6
+21033	21109	8086729879271501	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	a9691df629138ab6
+21033	21109	8086729879271501	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	a9691df629138ab6
+21109	21185	8086729880031303	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	840e68955c827d50
+21109	21185	8086729880031303	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	840e68955c827d50
+21185	21260	8086729880788518	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	c26706239bb4c0e3
+21185	21260	8086729880788518	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	c26706239bb4c0e3
+21260	21336	8086729881542028	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	2ad57632f599a517
+21260	21336	8086729881542028	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	2ad57632f599a517
+21336	21412	8086729882304380	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	7767cb32b7d6486
+21336	21412	8086729882304380	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	7767cb32b7d6486
+21412	21514	8086729883319620	CMakeFiles/googletest-populate-complete	7994d437faa6b06
+21412	21514	8086729883319620	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	7994d437faa6b06
+21412	21514	8086729883319620	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	7994d437faa6b06
+21412	21514	8086729883319620	C:/Users/alima/Documents/Praqraminq/orderbook/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	7994d437faa6b06

@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "OrderBookSkeleton",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "EmptyBookHasNoTopOfBook",
+          "file": "C:\/Users\/alima\/Documents\/Praqraminq\/orderbook\/tests\/order_book_test.cpp",
+          "line": 10
+        }
+      ]
+    }
+  ]
+}
